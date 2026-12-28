@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vector Web Studio</title>
+<meta name="claude:search" content="A portfolio and price list for Vector Web Studio, a web design studio. Visitors see what it builds, compare five price levels and get in touch on WhatsApp. Black and white with a neon purple glow.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#000;--paper:#fff;--neon:#b026ff;--mute:#d6d6d6;box-sizing:border-box;color-scheme:dark;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--ink);color:var(--paper);font:300 16px/1.6 Sora,system-ui,sans-serif}
+body::after{content:"";position:fixed;inset:0;z-index:-2;background:linear-gradient(to bottom,#000 55%,#1d0036 78%,#5a0f8c 100%)}
+body::before{content:"";position:fixed;inset:0 0 40%;z-index:-1;pointer-events:none;background:radial-gradient(1px 1px at 20px 30px,#fff,#0000) 0 0/137px 149px,radial-gradient(1px 1px at 90px 80px,#fffc,#0000) 0 0/191px 173px,radial-gradient(1.5px 1.5px at 130px 160px,#fff,#0000) 0 0/263px 239px,radial-gradient(2px 2px at 60px 110px,#d9b3ff,#0000) 0 0/331px 307px,radial-gradient(ellipse at 80% 25%,#b026ff24,#0000 45%),radial-gradient(ellipse at 10% 55%,#4b2bff1c,#0000 40%);-webkit-mask-image:linear-gradient(#000 60%,#0000);mask-image:linear-gradient(#000 60%,#0000)}
+main{max-width:760px;margin:auto;padding:24px}
+nav{display:flex;justify-content:space-between;gap:16px;font-weight:700}
+a{color:inherit}
+header{padding:96px 0 80px}
+h1{font-size:clamp(2.4rem,9vw,4.6rem);line-height:1.05;letter-spacing:-.03em;margin-bottom:24px}
+h2{font-size:1.8rem;margin:56px 0 16px}
+p{max-width:52ch;color:var(--mute)}
+.btn{display:inline-block;margin-top:28px;padding:14px 26px;background:var(--paper);color:var(--ink);font-weight:700;text-decoration:none}
+.btn:hover,.btn:focus-visible{background:var(--neon);color:var(--paper);outline:2px solid var(--paper)}
+ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+li{background:#000;border:1px solid #fff3;border-top:4px solid var(--neon);border-radius:14px;padding:24px;box-shadow:0 10px 30px #0008}
+li:last-child{grid-column:1/-1;background:var(--paper);color:var(--ink)}
+li:last-child span{color:#333}
+li b{display:block;font-size:2.6rem;line-height:1;letter-spacing:-.03em;padding-bottom:16px;margin-bottom:16px;border-bottom:1px solid #8886}
+li strong{display:block;font-size:1.1rem;margin-bottom:6px}
+li span{color:var(--mute);font-size:.9rem}
+footer{padding:64px 0 32px;text-align:center}
+footer p{margin:auto}
+#terms{display:none}
+#terms:target{display:block}
+#terms:target~#home{display:none}
+#terms h1{margin:56px 0 24px;font-size:clamp(2rem,8vw,3rem)}
+#terms h2{font-size:1.15rem;margin:32px 0 8px}
+#terms div{background:#000c;padding:1px 16px 24px}
+#cookie{position:fixed;left:12px;right:12px;bottom:0;margin:0 auto 12px;max-width:520px;background:#000;border:1px solid var(--neon);box-shadow:0 0 24px #b026ff80;padding:18px}
+#cookie[hidden]{display:none}
+#cookie .btn{margin:12px 16px 0 0;padding:10px 22px;border:0;font:700 15px Sora,system-ui,sans-serif;cursor:pointer}
+</style>
+</head>
+<body>
+<main>
+<section id="terms">
+<nav><span>Vector Web Studio</span><a href="#">Back to portfolio</a></nav>
+<h1>Terms and privacy</h1>
+<div>
+<h2>Quotes and scope</h2><p>Listed prices are in US dollars and cover the work described. Extra pages or features are quoted before work starts.</p>
+<h2>Payment</h2><p>A 50% deposit books the work. The balance is due before the site goes live or files are handed over.</p>
+<h2>Revisions and timing</h2><p>Two rounds of revisions are included. Delivery dates are agreed per project and depend on receiving your content on time.</p>
+<h2>Your content and ownership</h2><p>You confirm you may use the text, images and logos you send. The finished design is yours once paid in full. Third-party fonts, images and tools keep their own licences.</p>
+<h2>Cancellations and refunds</h2><p>If you cancel, you pay for work already done and the rest of your deposit is refunded. This does not limit your rights under consumer law.</p>
+<h2>Hosting and third parties</h2><p>Domain and hosting fees are not included. Outages or changes at outside providers are outside the studio’s control.</p>
+<h2>Privacy</h2><p>Details you send are used only to quote, deliver and support your project, and are never sold. This page loads fonts from Google, and messages go through WhatsApp, each under its own privacy policy. Under South Africa’s POPIA you may ask to see, correct or delete your information, or complain to the Information Regulator.</p>
+<h2>Cookies</h2><p>This site sets no tracking or advertising cookies. It only tries to remember in your browser that you closed the cookie notice.</p>
+<h2>Contact</h2><p><a href="https://wa.me/27727367095" target="_blank" rel="noopener">Message Vector Web Studio on WhatsApp</a></p>
+</div>
+</section>
+<div id="home">
+<nav><span>Vector Web Studio</span><a href="#prices">Prices</a></nav>
+<header>
+<h1>Websites that get your business noticed</h1>
+<p>Clean, fast marketing websites, designed and built for you by one person from start to finish.</p>
+<a class="btn" href="#prices">See prices</a>
+</header>
+
+<h2>What I build</h2>
+<p>Landing pages, business websites and refreshes of older sites, all made to look sharp on phones and turn visitors into enquiries.</p>
+
+<h2 id="demos">Demo websites</h2>
+<p>Open a sample site to see what yours could look like.</p>
+<div>
+<a class="btn" style="margin-right:10px" href="https://claude.ai/artifact/DfNWj8VptgWWG26kqzteNe" target="_blank" rel="noopener">Plumbing demo</a>
+<a class="btn" style="margin-right:10px" href="https://claude.ai/artifact/8s4SV8CQsztJCxVwSApLR3" target="_blank" rel="noopener">Roofing demo</a>
+<a class="btn" style="margin-right:10px" href="https://claude.ai/artifact/HDeA5YCcSnqDjrtteoiEF9" target="_blank" rel="noopener">Towing demo</a>
+<a class="btn" style="margin-right:10px" href="https://claude.ai/artifact/PQy2t8A83iFTtTPCze4j5b" target="_blank" rel="noopener">Electrician demo</a>
+</div>
+
+<h2 id="prices">Prices</h2>
+<ul>
+<li><b>$20</b><div><strong>Quick fix</strong><span>One small update to text, images or layout.</span></div></li>
+<li><b>$40</b><div><strong>Section refresh</strong><span>Redesign of one section, such as your hero or contact area.</span></div></li>
+<li><b>$60</b><div><strong>Link page</strong><span>A simple one-screen page with your links and contact details.</span></div></li>
+<li><b>$100</b><div><strong>Landing page</strong><span>One full page for a service or offer, ready for phones.</span></div></li>
+<li><b>$250</b><div><strong>Business website</strong><span>Up to four pages with services, gallery and contact.</span></div></li>
+</ul>
+
+<footer>
+<h2>Start your project</h2>
+<p>Tell me what you do and which option suits you.</p>
+<a class="btn" href="https://wa.me/27727367095" target="_blank" rel="noopener">Message me on WhatsApp</a>
+<p style="margin-top:32px"><a href="#terms">Terms and privacy</a></p>
+</footer>
+</div>
+</main>
+<aside id="cookie" aria-label="Cookie notice" hidden>
+<p><strong>Cookies</strong><br>No tracking or ad cookies here. Your browser just remembers that you closed this notice.</p>
+<button class="btn" type="button">Got it</button><a href="#terms">Read the policy</a>
+</aside>
+<script>
+const c=document.getElementById('cookie');
+let seen=false;
+try{seen=localStorage.getItem('cookieOk')==='1'}catch(e){}
+c.hidden=seen;
+c.querySelector('button').onclick=()=>{c.hidden=true;try{localStorage.setItem('cookieOk','1')}catch(e){}};
+</script>
+</body>
+</html>
